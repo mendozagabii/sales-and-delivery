@@ -1,0 +1,6 @@
+OrderID,CustomerName,Product,Quantity,TotalPrice,DeliveryStatus
+ORD001,Juan dela Cruz,Laptop,1,45000.00,Delivered
+ORD002,Maria Santos,Mouse,3,1500.00,Pending
+ORD003,Pedro Reyes,Keyboard,2,3000.00,In Transit
+ORD004,Ana Gomez,Monitor,1,12000.00,Pending
+ORD005,Jose Bautista,Headset,5,7500.00,Delivered
